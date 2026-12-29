@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS Gaming</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <aside class="left-rail">
+    <div class="brand-mark">N</div>
+    <button class="rail-btn active" data-page="home" title="Home">⌂</button>
+    <button class="rail-btn" data-page="predict" title="FPS Predictor">⌘</button>
+    <button class="rail-btn" data-page="finder" title="Game Finder">◈</button>
+    <button class="rail-btn" data-page="similar" title="Similar Games">◎</button>
+    <button class="rail-btn" data-page="home" title="Library">▣</button>
+    <div class="rail-spacer"></div>
+    <button class="rail-btn" id="soundToggleBtn" title="Toggle sound">♫</button>
+    <div class="rail-avatar">NX</div>
+  </aside>
+
+  <main class="main-area">
+    <header class="top-header">
+      <div>
+        <div class="eyebrow">NEXUS GAMING PLATFORM</div>
+        <h2>Good evening, <span>Gamer</span> <i>✦</i></h2>
+      </div>
+      <div class="header-actions">
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="globalSearch" placeholder="Search games...">
+        </div>
+        <button class="round-action">♧</button>
+        <button class="round-action">♢</button>
+      </div>
+    </header>
+
+    <!-- HOME -->
+    <section class="page active" id="homePage">
+
+      <div class="hero-layout">
+        <div class="featured-card">
+          <div class="featured-bg"></div>
+          <div class="featured-content">
+            <div class="pill"><span>●</span> FEATURED GAME</div>
+            <h1>VALORANT</h1>
+            <p>Precision is everything. Discover your gaming performance and get ready for the next match.</p>
+            <div class="featured-bottom">
+              <div class="mini-avatars"><b>G</b><b>N</b><b>X</b></div>
+              <span class="review-pill">✦ NEXUS GAMING PICK</span>
+            </div>
+          </div>
+          <div class="featured-art">V</div>
+        </div>
+
+        <div class="popular-panel">
+          <div class="panel-heading">
+            <h3>Popular Games</h3><span>•••</span>
+          </div>
+          <div class="popular-list" id="popularGames">
+            <div class="popular-item">
+              <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg" alt="">
+              <div><b>GTA V</b><small>Action · Open World</small></div><span>›</span>
+            </div>
+            <div class="popular-item">
+              <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg" alt="">
+              <div><b>Red Dead Redemption 2</b><small>Adventure · Action</small></div><span>›</span>
+            </div>
+            <div class="popular-item">
+              <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg" alt="">
+              <div><b>Cyberpunk 2077</b><small>RPG · Sci-fi</small></div><span>›</span>
+            </div>
+          </div>
+          <button class="text-link" data-goto="finder">Explore games <span>→</span></button>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><h3>New Games</h3><p>Explore games for your next adventure</p></div>
+        <button class="text-link" data-goto="finder">See more →</button>
+      </div>
+
+      
+<div class="new-games-grid">
+
+  <article class="game-tile">
+    <img src="https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840" alt="GTA VI">
+    <div class="tile-shade"></div>
+    <span class="tile-tag">FEATURED</span>
+    <div class="tile-info">
+      <h4>GRAND THEFT AUTO VI</h4>
+      <p>Action · Open World</p>
+    </div>
+  </article>
+
+  <article class="game-tile">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg" alt="Forza Horizon 5">
+    <div class="tile-shade"></div>
+    <span class="tile-tag">RACING</span>
+    <div class="tile-info">
+      <h4>FORZA HORIZON 5</h4>
+      <p>Racing · Open World</p>
+    </div>
+  </article>
+
+  <article class="game-tile">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg" alt="Hogwarts Legacy">
+    <div class="tile-shade"></div>
+    <span class="tile-tag">POPULAR</span>
+    <div class="tile-info">
+      <h4>HOGWARTS LEGACY</h4>
+      <p>Adventure · RPG</p>
+    </div>
+  </article>
+
+  <article class="game-tile">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg" alt="GTA V">
+    <div class="tile-shade"></div>
+    <span class="tile-tag">OPEN WORLD</span>
+    <div class="tile-info">
+      <h4>GRAND THEFT AUTO V</h4>
+      <p>Open World · Action</p>
+    </div>
+  </article>
+
+  <article class="game-tile">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg" alt="Elden Ring">
+    <div class="tile-shade"></div>
+    <span class="tile-tag">SOULS LIKE</span>
+    <div class="tile-info">
+      <h4>ELDEN RING</h4>
+      <p>Open World · RPG</p>
+    </div>
+  </article>
+
+  <article class="game-tile">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg" alt="The Witcher 3">
+    <div class="tile-shade"></div>
+    <span class="tile-tag">FANTASY RPG</span>
+    <div class="tile-info">
+      <h4>THE WITCHER 3</h4>
+      <p>Open World · RPG</p>
+    </div>
+  </article>
+
+<!-- GAME 7 - GOD OF WAR -->
+<article class="game-tile">
+  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg" alt="God of War">
+  <div class="tile-shade"></div>
+  <span class="tile-tag">ACTION</span>
+  <div class="tile-info">
+    <h4>GOD OF WAR</h4>
+    <p>Action · Adventure</p>
+  </div>
+</article>
+
+<!-- GAME 8 - ELDEN RING NIGHTREIGN -->
+<article class="game-tile">
+  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg" alt="Elden Ring Nightreign">
+  <div class="tile-shade"></div>
+  <span class="tile-tag">MULTIPLAYER</span>
+  <div class="tile-info">
+    <h4>ELDEN RING NIGHTREIGN</h4>
+    <p>Action · RPG</p>
+  </div>
+</article>
+
+<!-- GAME 9 - BLACK MYTH WUKONG -->
+<article class="game-tile">
+  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg" alt="Black Myth Wukong">
+  <div class="tile-shade"></div>
+  <span class="tile-tag">FANTASY</span>
+  <div class="tile-info">
+    <h4>BLACK MYTH WUKONG</h4>
+    <p>Action · Adventure</p>
+  </div>
+</article>
+
+
+</div>
+
+
+      <div class="bottom-grid">
+        <div class="downloads-panel">
+          <div class="panel-heading"><h3>Gaming Performance</h3><button class="text-link" data-goto="predict">Open Predictor →</button></div>
+          <div class="download-row">
+            <div class="download-icon">FPS</div>
+            <div class="download-details"><b>FPS Predictor</b><small>AI-powered hardware performance estimate</small></div>
+            <button class="play-btn" data-goto="predict">↗</button>
+          </div>
+          <div class="download-row">
+            <div class="download-icon purple">GPU</div>
+            <div class="download-details"><b>Game Finder</b><small>Discover games compatible with your PC</small></div>
+            <button class="play-btn" data-goto="finder">↗</button>
+          </div>
+          <div class="download-row">
+            <div class="download-icon gold">AI</div>
+            <div class="download-details"><b>Similar Games</b><small>Discover titles based on your favourites</small></div>
+            <button class="play-btn" data-goto="similar">↗</button>
+          </div>
+        </div>
+
+        <div class="statistics-panel">
+          <div class="panel-heading"><h3>Your Statistics</h3><span>↗</span></div>
+          <div class="stat-ring"><div><small>GAME DATABASE</small><b id="gamesCount">—</b><small>GAMES</small></div></div>
+          <div class="stat-numbers">
+            <div><b id="gpuCount">—</b><small>GPUs</small></div>
+            <div><b id="modelStatus">—</b><small>AI MODEL</small></div>
+            <div><b id="mae">—</b><small>MODEL MAE</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FPS PREDICTOR -->
+    <section class="page tool-page" id="predictPage">
+      <div class="page-title"><div class="eyebrow">NEXUS INTELLIGENCE / 01</div><h1>FPS <span>PREDICTOR</span></h1><p>Estimate your gaming performance with machine learning.</p></div>
+      <div class="tool-layout">
+        <div class="tool-card">
+          <h3>Your Hardware</h3>
+          <label>SELECT GAME</label>
+          <input id="game" list="gamesList" placeholder="Search a game...">
+          <datalist id="gamesList"></datalist>
+
+          <label>GRAPHICS CARD</label>
+          <div class="gpu-picker" id="gpuPicker">
+            <input id="gpuSearch" placeholder="Search your GPU..." autocomplete="off">
+            <div class="gpu-options" id="gpuOptions"></div>
+            <input id="gpu" type="hidden">
+          </div>
+
+          <label>PROCESSOR</label>
+          <select id="cpu">
+            <option value="">Select processor</option>
+            <option>Intel Core i3</option><option>Intel Core i5</option>
+            <option>Intel Core i7</option><option>Intel Core i9</option>
+            <option>AMD Ryzen 3</option><option>AMD Ryzen 5</option>
+            <option>AMD Ryzen 7</option><option>AMD Ryzen 9</option>
+          </select>
+
+          <label>INSTALLED RAM</label>
+          <div class="ram-options">
+            <button data-ram="8">8 GB</button><button class="selected" data-ram="16">16 GB</button>
+            <button data-ram="32">32 GB</button><button data-ram="64">64 GB</button>
+          </div>
+          <button class="main-btn" id="predictBtn">PREDICT FPS →</button>
+        </div>
+
+        <div class="tool-card result-card">
+          <div class="eyebrow">AI PERFORMANCE REPORT</div>
+          <div id="emptyResult" class="empty-state"><div>⌁</div><h3>Ready to analyse</h3><p>Select your game and hardware to see the estimated FPS.</p></div>
+          <div id="predictionOutput" class="prediction-output hidden">
+            <div class="eyebrow" id="resultGame">GAME</div>
+            <div class="fps-value"><b id="fpsValue">--</b><span>FPS</span></div>
+            <h3 id="performanceLabel">PERFORMANCE</h3>
+            <div class="meter"><i id="fpsMeter"></i></div>
+            <div class="result-meta"><div><small>GPU</small><b id="resultGpu">—</b></div><div><small>CPU</small><b id="resultCpu">—</b></div><div><small>MODEL MAE</small><b id="resultMae">—</b></div></div>
+            <p id="resultNote">Estimated performance at 1080p High settings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME FINDER -->
+    <section class="page tool-page" id="finderPage">
+      <div class="page-title"><div class="eyebrow">NEXUS INTELLIGENCE / 02</div><h1>GAME <span>FINDER</span></h1><p>Find games that match your PC hardware.</p></div>
+      <div class="tool-card">
+        <div class="finder-controls">
+          <div><label>GRAPHICS CARD</label><div class="gpu-picker" id="finderGpuPicker"><input id="finderGpuSearch" placeholder="Search GPU..." autocomplete="off"><div class="gpu-options" id="finderGpuOptions"></div><input id="finderGpu" type="hidden"></div></div>
+          <div><label>PROCESSOR</label><select id="finderCpu"><option value="">Select CPU</option><option>Intel Core i3</option><option>Intel Core i5</option><option>Intel Core i7</option><option>Intel Core i9</option><option>AMD Ryzen 3</option><option>AMD Ryzen 5</option><option>AMD Ryzen 7</option><option>AMD Ryzen 9</option></select></div>
+          <div><label>RAM</label><select id="finderRam"><option value="8">8 GB</option><option value="16" selected>16 GB</option><option value="32">32 GB</option><option value="64">64 GB</option></select></div>
+          <button class="main-btn" id="findBtn">FIND GAMES →</button>
+        </div>
+        <div class="results-grid" id="finderResults"><div class="empty-state">Select your GPU to find compatible games.</div></div>
+      </div>
+    </section>
+
+    <!-- SIMILAR GAMES -->
+    <section class="page tool-page" id="similarPage">
+      <div class="page-title"><div class="eyebrow">NEXUS INTELLIGENCE / 03</div><h1>SIMILAR <span>GAMES</span></h1><p>Discover games that match your favourite titles.</p></div>
+      <div class="tool-card">
+        <label>ENTER A GAME TITLE</label>
+        <div class="similar-controls"><input id="similarGame" list="gamesList" placeholder="Search game..."><button class="main-btn" id="similarBtn">FIND SIMILAR →</button></div>
+        <div class="results-grid" id="similarResults"><div class="empty-state">Choose a game to discover similar titles.</div></div>
+      </div>
+    </section>
+
+    <footer><span>© 2026 NEXUS GAMING INTELLIGENCE</span><span>POWERED BY MACHINE LEARNING ✦</span></footer>
+  </main>
+
+  <aside class="right-rail">
+    <div class="profile-circle">NX</div>
+    <div class="friends-title">GAMERS <span>●</span></div>
+    <div class="friend-list">
+  <div class="friend online">
+    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=ShadowWolf" alt="Gamer Avatar">
+  </div>
+  <div class="friend">
+    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=CyberNinja" alt="Gamer Avatar">
+  </div>
+  <div class="friend">
+    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=FireDragon" alt="Gamer Avatar">
+  </div>
+  <div class="friend">
+    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=GhostRider" alt="Gamer Avatar">
+  </div>
+  <div class="friend">
+    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=DarkPhoenix" alt="Gamer Avatar">
+  </div>
+  <div class="friend">
+    <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=NightHunter" alt="Gamer Avatar">
+  </div>
+</div>
+    <div class="rail-divider"></div>
+    <div class="activity-dot">♫</div><div class="activity-dot">⌘</div>
+    <div class="activity-dot">◈</div>
+  </aside>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
