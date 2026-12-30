@@ -83,7 +83,7 @@ http://127.0.0.1:5000
 
 🎓 B.Voc Data Science | AI & ML Enthusiast
 
-[GitHub](https://github.com/sethupathy11) • [LinkedIn](https://linkedin.com/sethupathy11)
+[Website](https://sethupathy.rf.gd) • [LinkedIn](https://linkedin.com/sethupathy11)
 
 ---
 
