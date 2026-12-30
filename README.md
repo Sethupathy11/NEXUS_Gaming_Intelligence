@@ -48,7 +48,7 @@ NEXUS Gaming Intelligence is an AI-powered gaming platform that predicts FPS and
 **1. Clone Repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Sethupathy11/NEXUS_Gaming_Intelligence.git
 ```
 
 **2. Install Dependencies**
