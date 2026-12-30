@@ -1,6 +1,6 @@
 # 🎮 NEXUS Gaming Intelligence
 
-![NEXUS Banner](screenshots/nexus-banner.png)
+![NEXUS Banner](screenshot/nexus-banner.png)
 
 ### 🚀 AI Gaming Performance Prediction & Game Recommendation
 
@@ -32,7 +32,7 @@ NEXUS Gaming Intelligence is an AI-powered gaming platform that predicts FPS and
 
 ## 🖼️ Project Output
 
-![NEXUS Dashboard](screenshots/nexus-dashboard.png)
+![NEXUS Dashboard](screenshot/nexus-dashboard.png)
 
 ## 🧰 Technologies Used
 
